@@ -1,7 +1,7 @@
 /* sw.js — Offline cache for the packaged TurboWarp app.
    Place this file in the SAME folder as index.html. */
 
-const CACHE_NAME = "turbowarp-offline-v1";
+const CACHE_NAME = "compass-offline-v1";
 const APP_SHELL = ["./", "./index.html"];
 
 self.addEventListener("install", (event) => {
